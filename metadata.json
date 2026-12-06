@@ -1,0 +1,6 @@
+{
+  "name": "H9loop Explorer Coach",
+  "description": "Guided Paste-Back Mode AI coach and instructor kit for the H9loop Code Base Explorer lab (First Look and Steps 0 to 8).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
